@@ -46,17 +46,19 @@ export const config = {
         },
         {
             id: 3,
-            title: "Library Management System",
+            title: "Employee Management",
             category: "Full Stack",
-            technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask",
-            image: "/images/project-3.webp"
+            technologies: "React, JavaScript, CSS",
+            image: "/images/project-3.webp",
+            link: "https://employee-management-teal-rho.vercel.app"
         },
         {
             id: 4,
-            title: "Villa-Agency",
+            title: "Bill Generator",
             category: "Full Stack",
-            technologies: "React, CSS, JavaScript",
-            image: "/images/project-4.webp"
+            technologies: "React, JavaScript, Authentication, CSS",
+            image: "/images/project-4.webp",
+            link: "https://bill-generator-sepia-chi.vercel.app"
         },
         {
             id: 5,
